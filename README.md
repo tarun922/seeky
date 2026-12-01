@@ -53,14 +53,25 @@
 
 ## 🆕 What's new
 
-**Latest: [v2.0.5](https://github.com/tarun922/seeky/releases/tag/v2.0.5)**
+**Latest: [v2.1.0](https://github.com/tarun922/seeky/releases/tag/v2.1.0)**
+
+- 🎧 **Taste Setup**: pick your languages, genres, moods and favourite artists, or import a YouTube playlist (Public or Unlisted), and Seeky builds your first feed from real examples. Every song has an **Add to taste** button, and **Never recommend** removes an artist with one tap.
+- 🧠 **A much smarter Smart Feed** (works without AI): the queue follows what is playing using YouTube's own Mix, a related-artist graph via Deezer, and same-feeling matching. Songs are ranked instead of "first result wins", one artist can't take over, and slowed/nightcore and hour-long mixes stay out. It also learns from your skips and finishes.
+- 🏷️ **Proper song info**: cards show the real artist(s) and a clean title, and collabs, *feat.* credits and versions (Slowed, Remix) are understood.
+- ✨ **AI Feed** (optional, bring your own keys): works with Gemini, Groq, OpenRouter, Mistral, NVIDIA NIM, Cerebras or any OpenAI-compatible server. Multiple keys per provider rotate on rate limits, and keys are stored encrypted with your system keychain when available. If the AI is off or failing, the normal feed keeps working.
+- ⚡ **Faster playback start**: if YouTube's fast extraction path never works on your machine, Seeky stops retrying it.
+
+[Full release notes →](https://github.com/tarun922/seeky/releases/latest)
+
+<details>
+<summary>Earlier: v2.0.5</summary>
 
 - 🎌 **Seeky Anime**, a new built-in plugin: browse Trending, Popular, Seasonal and Schedule, then watch with SUB/DUB, subtitles and playback speed, all inside Seeky.
 - 📥 **Downloads and offline library**: pick 1080p / 720p / 480p / 360p or audio only, download single episodes or whole batches, and play them offline from *Stored Anime*.
 - 📋 **My List and Continue Watching**: track Watching / Completed / Plan to Watch / On Hold / Dropped, and resume exactly where you left off.
 - 🛠️ **Reliability and plugin system**: longer timeouts and a live "Starting server…" counter for slow cold starts, automatic port-conflict handling, and plugin files now load in the right order.
 
-[Full release notes →](https://github.com/tarun922/seeky/releases/latest)
+</details>
 
 ---
 
@@ -79,7 +90,7 @@ Most music apps make you pick a lane: *local only* or *streaming only*. Seeky do
 
 | | |
 |---|---|
-| 🌊 **Smart Feed** | Play one song and let Seeky do the rest. The feed generator builds an endless queue from your first pick, so you never have to curate a playlist. |
+| 🌊 **Smart Feed** | Play one song and let Seeky do the rest. The feed generator builds an endless queue from your first pick, so you never have to curate a playlist. Teach it your taste in Settings → Taste Setup, and optionally plug in your own AI keys for even better picks. |
 | 🎵 **Play everything** | Local files, YouTube streams, and Spotify-imported playlists in one library. Supports `mp3`, `flac`, `opus`, `ogg`, `wav` and more. |
 | 📥 **Spotify import** | Bring your playlists over, subscription or not. |
 | 📺 **YouTube playlists** | Paste a playlist URL and play it like a local playlist, with caching for skip-free listening. |
@@ -249,7 +260,7 @@ Yes. No ads, no subscription, no account needed for core features.
 Fully, for local files. Downloaded anime episodes also play offline. YouTube playback, Spotify import and anime streaming need internet.
 
 **Is my data private?**
-Seeky doesn't send your library or listening data anywhere. Song ID and Discord RPC only activate when you enable them.
+Seeky doesn't send your library or listening data anywhere. Song ID, Discord RPC and the optional AI Feed (which talks to the AI provider you choose, with your own key) only activate when you enable them.
 
 **Where's the source code?**
 Seeky is currently closed-source. If this repo reaches **2,000 stars**, the full source code, including the Smart Feed generator, will be open-sourced. Plugins are supported today, and a public plugin API and community extensions are planned.
