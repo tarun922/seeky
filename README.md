@@ -52,8 +52,8 @@
 ---
 
 ## 🆕 What's new
-
-**Latest: [v2.1.1](https://github.com/tarun922/seeky/releases/tag/v2.1.1)**
+## Anime fixed in latest version 
+**Latest: [v2.1.1](https://github.com/tarun922/seeky/releases/tag/v2.1.2)**
 
 - 🎧 **Taste Setup**: pick your languages, genres, moods and favourite artists, or import a YouTube playlist (Public or Unlisted), and Seeky builds your first feed from real examples. Every song has an **Add to taste** button, and **Never recommend** removes an artist with one tap.
 - 🧠 **A much smarter Smart Feed** (works without AI): the queue follows what is playing using YouTube's own Mix, a related-artist graph via Deezer, and same-feeling matching. Songs are ranked instead of "first result wins", one artist can't take over, and slowed/nightcore and hour-long mixes stay out. It also learns from your skips and finishes.
