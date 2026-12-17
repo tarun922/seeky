@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seeky.isroot.in/sitemap.xml
